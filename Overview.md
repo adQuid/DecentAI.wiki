@@ -1,0 +1,3 @@
+The code contained below can be divided into two [examples](DecentAI/wiki/example-games) and the [AIBrain package](AIBrain). Decent AI is intended to be used as a tool to determine what a logical course of action would be in a game based on the model provided to it. It does not actually take actions on the model itself in case a developer wants to use a second layer of AI to make further decisions, or have logic to rule out the AI's decisions altogether. 
+
+The [AIBrain](DecentAI/wiki/AIBrain) class works by making copies of the [game model](DecentAI/wiki/game) provided and running hypothetical versions of the game under the assumption it took different courses of action, and evaluating the results based on the [scoring model](DecentAI/wiki/GameEvaluator) provided to it.
