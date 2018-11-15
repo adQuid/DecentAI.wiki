@@ -1,0 +1,1 @@
+The Game interface represents the full state of your game. 
