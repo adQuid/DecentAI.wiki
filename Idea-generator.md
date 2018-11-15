@@ -8,4 +8,4 @@ At the time of writing, IdeaGenerator writing is an art form that has only been 
 
 * The IdeaGenerator is a good place to put in any fixed sequences or "manners" that don't change much based on context. If you would never take off with a plane without putting fuel in it that same turn, simply always pair those two actions together here, saving computation time and preventing bots from doing strange behaviors.
 
-* The list of actions returned by an individual iteration should be an atomic 
+* The list of actions returned by an individual iteration should be an atomic "move", that wouldn't be too 
