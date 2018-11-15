@@ -5,3 +5,5 @@ Each player starts with two planets. On those planets players can build industry
 
 Try changing the costs and effects of the various build actions, turning off raids, or changing the payoff for turning minerals into currency to see the AI react.
 
+## Medciv
+
