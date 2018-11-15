@@ -1,0 +1,1 @@
+The AIBrain class is the main point of interaction with Decent AI. It is designed to be used via an instance for each player in the game you intend to be controlled by the computer, then stored with the game's controller (but not the model of the (Game)[game] object) from turn to turn.
