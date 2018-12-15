@@ -8,6 +8,6 @@ Each player starts with two planets. On those planets players can build industry
 Try changing the costs and effects of the various build actions, turning off raids, or changing the payoff for turning minerals into currency to see the AI react. The "spacegame.ui.Mainmenu" class contains the main method.
 
 ## Medciv
-Each player is a medival peasant with some livestock that you can get food from. This game is playable by a human player, giving you a chance to enter diplomacy with the other player in the game to see what the AI would and would not agree to. Actually doing the exchange of items is not implemented.
+Each player is a medival peasant with some livestock that you can get food from. This game is playable by a human player, giving you a chance to enter diplomacy with the other player in the game to see what the AI would and would not agree to. 
 
 Try changing the amounts of resources livestock provide, the time cost of taking care of animals, what each player starts with, or how fast food rots to see how the AI makes different decisions, and values trades differently. the "medciv.ui.MainUI" class contains the main method.
