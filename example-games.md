@@ -1,4 +1,4 @@
-The following games are built to demonstrate situations the AI may come up against, and what it would do. Feel free to play around with the source code of each to see how the AI makes different choices.
+The following games are built to demonstrate situations the AI may come up against, and what it would do. Feel free to play around with the source code of each to see how the AI makes different choices. Note that some parts of each program use standard out to display more details on what the AI is thinking.
 
 I won't vouch for the code style of either game; I intentionally used different choices to solve the same problems in different ways to showcase how Decent AI can be used, and didn't give them nearly as much scrutiny as the main package. 
 
